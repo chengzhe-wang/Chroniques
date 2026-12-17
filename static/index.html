@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0c1828" />
+    <title>Chroniques · Aventures interactives</title>
+    <link rel="icon" href="/static/images/plume.svg" />
+    <link rel="stylesheet" href="/static/css/style.css" />
+    <script defer src="/static/js/landscape.js"></script>
+    <script defer src="/static/js/app.js"></script>
+  </head>
+  <body>
+    <div id="art"></div>
+    <div class="grain"></div>
+    <header>
+      <button id="logo" data-go="home"><img src="/static/images/plume.svg" alt="" />Chroniques</button>
+      <nav>
+        <button data-go="saves" title="Mes parties"></button
+        ><button data-go="help" title="Comment jouer"></button>
+      </nav>
+    </header>
+    <main id="app"></main>
+    <div id="alert" role="alert" hidden></div>
+    <dialog id="modal"></dialog>
+    <dialog id="busy" aria-labelledby="waitTitle">
+      <img alt="" src="/static/images/plume.svg" />
+      <h2 id="waitTitle"></h2>
+      <div class="loader"></div>
+      <small>Génération locale · <span id="seconds">0 s</span></small>
+    </dialog>
+  </body>
+</html>

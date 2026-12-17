@@ -1,0 +1,9 @@
+# Serveur web, modèles de données et communication avec Ollama
+fastapi==0.168.1
+uvicorn==0.58.0
+pydantic==2.14.4
+ollama==0.6.5
+httpx==0.29.0
+
+# Tests hors ligne
+pytest==9.2.0

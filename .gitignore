@@ -1,0 +1,52 @@
+# Environnements Python et fichiers locaux
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Tests et analyse
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Données privées du joueur, sorties brutes des essais et modèles
+/saves/
+/resultats/
+.ollama/
+*.gguf
+*.log
+
+# Configuration locale et secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Éditeurs, système et fichiers de travail
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.tmp
+~$*
+.~lock.*
+
+# Documents, démonstration et protocole d’évaluation réservés au poste local
+/documentation/
+/demonstration.py
+/tests/evaluation.py
+/tests/comparaison.py
+/tests/parties.py
+/ai/prompts/simple.txt
+*.docx
+*.pdf
